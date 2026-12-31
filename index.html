@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yahya Hilo — Computer Science student and aspiring cybersecurity professional.">
+  <title>Yahya Hilo | Cybersecurity Portfolio</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#121d30;--text:#edf3ff;--muted:#a9b8ce;--accent:#55d6be;--line:#26364e}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{width:min(1080px,92%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b1220ed;backdrop-filter:blur(10px);z-index:5}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .brand{font-weight:800;letter-spacing:.4px}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+    .hero{padding:88px 0 70px;display:grid;grid-template-columns:1.5fr .8fr;gap:38px;align-items:center}
+    .tag{color:var(--accent);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.08;margin:12px 0}
+    h2{font-size:2rem;margin:0 0 20px} h3{margin:0 0 8px}
+    p{color:var(--muted);margin:0 0 16px}
+    .intro{font-size:1.12rem;max-width:680px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{display:inline-block;padding:11px 17px;border-radius:9px;background:var(--accent);color:#07151a;font-weight:700}
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .profile-card,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+    .monogram{width:112px;height:112px;border-radius:28px;background:linear-gradient(135deg,#55d6be,#4c7cf3);display:grid;place-items:center;color:#07151a;font-size:2.3rem;font-weight:900;margin-bottom:18px}
+    .profile-card ul{padding-left:19px;color:var(--muted);margin-bottom:0}
+    section{padding:58px 0;border-top:1px solid var(--line)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .chips{display:flex;gap:10px;flex-wrap:wrap}
+    .chip{padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:#101a2b}
+    .meta{font-size:.88rem;color:var(--accent);margin-bottom:10px}
+    .card p{margin-bottom:14px}
+    footer{padding:28px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.grid{grid-template-columns:1fr}.links{gap:12px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">YAHYA HILO</div>
+      <div class="links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="tag">Computer Science Student · Aspiring Cybersecurity Professional</div>
+      <h1>Hi, I'm Yahya Hilo.</h1>
+      <p class="intro">I’m a Computer Science student at Addis Ababa Science and Technology University, Ethiopia. I enjoy learning how technology works, building practical skills, and solving problems. I’m currently developing my knowledge in cybersecurity and Python programming.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">Explore my projects</a>
+        <a class="btn secondary" href="https://github.com/yahyahilo123-stack" target="_blank" rel="noopener">Visit my GitHub</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="monogram">YH</div>
+      <h3>Current focus</h3>
+      <ul>
+        <li>Cybersecurity fundamentals</li>
+        <li>Python programming</li>
+        <li>Log analysis and security labs</li>
+        <li>Continuous learning</li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="tag">A little about me</div>
+    <h2>Learning by building</h2>
+    <p>I’m interested in cybersecurity because it combines technology, investigation, and problem-solving. I like learning new tools and applying what I learn through beginner-friendly projects and authorized practice environments.</p>
+    <p>My goal is to keep improving my technical abilities, contribute to meaningful projects, and grow into a responsible technology professional.</p>
+  </section>
+
+  <section id="skills">
+    <div class="tag">What I'm learning</div>
+    <h2>Skills</h2>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">Cybersecurity Fundamentals</span>
+      <span class="chip">Linux Log Analysis</span><span class="chip">Network Log Analysis</span>
+      <span class="chip">Regular Expressions</span><span class="chip">Git & GitHub</span>
+      <span class="chip">Streamlit</span><span class="chip">Problem Solving</span>
+      <span class="chip">Technical Documentation</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="tag">Selected work</div>
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="meta">CYBERSECURITY · PYTHON</div>
+        <h3>SkillMe LogSentry</h3>
+        <p>A beginner Python project for parsing authentication logs, identifying successful and failed login events, and testing log-processing behavior.</p>
+        <a href="https://github.com/yahyahilo123-stack/SkillMe-LogSentry-Cybersecurity" target="_blank" rel="noopener">View project on GitHub →</a>
+      </article>
+      <article class="card">
+        <div class="meta">AUTHORIZED PRACTICE LAB · INVENTORY</div>
+        <h3>SWYNEX Inventory Lab Assets</h3>
+        <p>A simulated lab exercise documenting fictional assets, reviewing supplied event records, and recording assumptions and validation evidence.</p>
+        <a href="https://github.com/yahyahilo123-stack/SWYNEX-Inventory-lab-assets" target="_blank" rel="noopener">View project on GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="tag">Learning milestones</div>
+    <h2>Certificates & Recognition</h2>
+    <div class="grid">
+      <div class="card"><h3>Cyber Security</h3><p>Certificate · 2026</p></div>
+      <div class="card"><h3>Mathematics Competition</h3><p>Award · 2026</p></div>
+      <div class="card"><h3>Robotics</h3><p>Certificate · 2023</p></div>
+      <div class="card"><h3>Programming</h3><p>Certificate · 2023</p></div>
+      <div class="card"><h3>Advanced Mathematics</h3><p>Certificate · 2023</p></div>
+      <div class="card"><h3>Electricity and Design Lab</h3><p>Certificate · 2023</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="tag">Let's connect</div>
+    <h2>Contact</h2>
+    <p>For project collaboration, learning opportunities, or professional connections, you can find me on GitHub.</p>
+    <a class="btn" href="https://github.com/yahyahilo123-stack" target="_blank" rel="noopener">GitHub Profile</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Yahya Hilo · Built with HTML and CSS.</div>
+</footer>
+</body>
+</html>
